@@ -32,7 +32,7 @@ This guide recommends installing `QEMU` using system package manager:
 sudo apt update -y
 sudo apt install -y \
   qemu-system \
-  qemu-user-static \
+  qemu-user \
   qemu-system-common
 ```
 

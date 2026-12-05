@@ -88,6 +88,9 @@ path+=(
   # Pi
   "${HOME}/.local/opt/pi"
 
+  # Matlab
+  "${HOME}/.local/opt/matlab/bin"
+
   # Haskell
   "${HOME}/.ghcup/bin"
   "${HOME}/.cabal/bin"
