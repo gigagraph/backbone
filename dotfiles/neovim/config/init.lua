@@ -1681,8 +1681,9 @@ local blinkcmp_lazy_spec = bpu:declare_lazy_spec(
         ["<C-P>"] = { "select_prev", "fallback_to_mappings" },
         ["<C-N>"] = { "select_next", "fallback_to_mappings" },
 
-        ["<Tab>"] = { "snippet_forward", "fallback" },
-        ["<S-Tab>"] = { "snippet_backward", "fallback" },
+        -- Do not enable tabs to navigate snippets
+        -- ["<Tab>"] = { "snippet_forward", "fallback" },
+        -- ["<S-Tab>"] = { "snippet_backward", "fallback" },
 
         ["<C-B>"] = { "scroll_documentation_up", "fallback" },
         ["<C-F>"] = { "scroll_documentation_down", "fallback" },
