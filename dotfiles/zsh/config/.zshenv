@@ -14,3 +14,5 @@ ZDOTDIR="${XDG_CONFIG_HOME}/zsh"
 
 # Rust
 . "${HOME}/.cargo/env"
+
+skip_global_compinit=1 # Do not generate global compinit that may come from distro config
