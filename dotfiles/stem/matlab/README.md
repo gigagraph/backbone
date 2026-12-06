@@ -43,5 +43,5 @@ EOF
 Give the desktop entry file execute permissions:
 
 ```bash
-chmod +x "${XDG_DATA_HOME:-${HOME}/.local/share}/applications/firefox_dev.desktop"
+chmod +x "${XDG_DATA_HOME:-${HOME}/.local/share}/applications/matlab.desktop"
 ```

@@ -74,7 +74,7 @@ path+=(
   "/usr/lib/llvm-19/bin"
 
   # zig binaries
-  "/usr/local/zig-current/bin"
+  "/usr/local/zig-current"
 
   # Go binaries + program builds
   "/usr/local/go/bin"
@@ -90,6 +90,9 @@ path+=(
 
   # Matlab
   "${HOME}/.local/opt/matlab/bin"
+
+  # ghostty
+  "${HOME}/.local/opt/ghostty/bin"
 
   # Haskell
   "${HOME}/.ghcup/bin"
