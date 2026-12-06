@@ -9,7 +9,7 @@
 >
 > [You can verify the versions of the installed toolcahins with the script](../../system-setup/toolchains/README.md#verify-versions-of-the-installed-toolchains).
 
-This guide [recommends building Ghostty from sources][ghosty-docs-build-from-sources] with `nix`.
+This guide [recommends building Ghostty from sources][ghosty-docs-build-from-sources] using the host toolchain.
 
 Install dependencies:
 
@@ -29,7 +29,7 @@ Download Ghostty source tarball-based build:
 ```bash
 GHOSTTY_VERSION="<version>"
 curl -O --output-dir "${HOME}/Downloads" "https://release.files.ghostty.org/${GHOSTTY_VERSION}/ghostty-${GHOSTTY_VERSION}.tar.gz"
-curl -O --output-dir "${HOME}/Downloads" "https://release.files.ghostty.org/${GHOSTTY_VERSION}/ghostty-VERSION.tar.gz.minisig"
+curl -O --output-dir "${HOME}/Downloads" "https://release.files.ghostty.org/${GHOSTTY_VERSION}/ghostty-${GHOSTTY_VERSION}.tar.gz.minisig"
 ```
 
 Verify the download:
@@ -42,17 +42,11 @@ minisign -Vm ./ghostty-${GHOSTTY_VERSION}.tar.gz -P 'RWQlAjJC23149WL2sEpT/l0QKy7
 Unpack the source code:
 
 ```bash
-tar -xf ghostty-${GHOSTTY_VERSION}.tar.gz
-cd ./ghostty-${GHOSTTY_VERSION}
+tar -xf "ghostty-${GHOSTTY_VERSION}.tar.gz"
+cd "./ghostty-${GHOSTTY_VERSION}"
 ```
 
-Activate `nix` build environment:
-
-```bash
-nix develop
-```
-
-Run the build in the `nix` environment:
+It is recommended to build ghostty using the host `zig` toolchain to properly link the build against system libraries.
 
 ```bash
 zig build -p "${HOME}/.local/opt/ghostty" -Doptimize=ReleaseFast
@@ -90,3 +84,9 @@ chmod +x "${XDG_DATA_HOME:-${HOME}/.local/share}/applications/ghostty.desktop"
 [ghosty-docs]: https://ghostty.org/docs
 [ghosty-docs-build-from-sources]: https://ghostty.org/docs/install/build#debian-and-ubuntu
 [ghosty-github]: https://github.com/ghostty-org/ghostty
+
+### Integrate `ghostty` with other programs
+
+#### zsh
+
+See the corresponding section in the [zsh docs file in this repo](../zsh/README.md#ghostty).

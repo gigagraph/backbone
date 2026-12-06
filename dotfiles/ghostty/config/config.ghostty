@@ -1,0 +1,12 @@
+font-family = "JetBrainsMono Nerd Font"
+font-size = 16
+
+scrollbar = system
+scrollback-limit = 100000
+
+link-url = true
+link-previews = false
+
+clipboard-read = ask
+clipboard-write = ask
+clipboard-trim-trailing-spaces = false

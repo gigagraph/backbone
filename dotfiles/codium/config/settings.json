@@ -14,11 +14,12 @@
   "editor.experimentalWhitespaceRendering": "font",
 
   // Fonts
-  "editor.fontFamily": "'Iosevka NF', monospace",
+  "editor.fontFamily": "JetBrainsMono Nerd Font",
   "editor.fontSize": 16,
   "editor.fontLigatures": true,
-  "terminal.integrated.fontFamily": "IosevkaTerm Nerd Font",
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
   "terminal.integrated.fontLigatures.enabled": true,
   "terminal.integrated.allowChords": false,
   "terminal.integrated.sendKeybindingsToShell": true,
+  "terminal.integrated.fontLigatures.featureSettings": "\"liga\" on",
 }

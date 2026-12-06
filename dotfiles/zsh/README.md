@@ -342,6 +342,38 @@ cp "$(pwd)/completions/zsh/_eza" "${ZSH_COMPLETIONS_DIR}/_eza"
 sed 's/__eza/_eza/g' --in-place "${ZSH_COMPLETIONS_DIR}/_eza"
 ```
 
+#### `ghostty`
+
+Before proceeding, [ensure that you have `ghostty` installed on your system](../ghostty/README.md).
+
+##### `ghostty` shell integration
+
+> [!NOTE]
+>
+> For security reasons, this guide recommends to statically save the integration script to a file that you will load from your `.zshrc`. This also means that it is best to use `ghostty` to update this script every time you update `ghostty`.
+
+Assuming `ghostty` has been installed [following the instructions from this repo](../ghostty/README.md#installation), copy the integration script from the sources into the local zsh plugins directory:
+
+```bash
+# Run the script relative to the ghostty sources directory
+cp ./src/shell-integration/zsh/ghostty-integration "${ZSH_CUSTOM_PLUGINS_DIR}/ghostty-integration"
+```
+
+Then, make sure your `.zshrc` contains the following configuration **after the `compinit`**:
+
+```bash
+[ -f "${ZSH_CUSTOM_PLUGINS_DIR}/ghostty-integration" ] && source "${ZSH_CUSTOM_PLUGINS_DIR}/ghostty-integration"
+```
+
+##### `ghostty` completions
+
+`ghostty` stores completions along with its installtion. Copy them to the zsh completions dir:
+
+```bash
+cp "${HOME}/.local/opt/ghostty/share/${SHELL##*/}/site-functions/_ghostty" "${ZSH_COMPLETIONS_DIR}/_ghostty"
+
+```
+
 #### `zoxide`
 
 Before proceeding, [ensure that you have `zoxide` installed on your system](../terminal-utils/zoxide/README.md#installation).

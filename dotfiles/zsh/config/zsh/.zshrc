@@ -176,6 +176,10 @@ bindkey '^[[Z' reverse-menu-complete
 
 # Initialize and compile plugins & completions
 
+if [[ "${ZSH_CUSTOM_PLUGINS_DIR}/ghostty-integration" -nt "${ZSH_CUSTOM_PLUGINS_DIR}/ghostty-integration.zwc" ]]; then
+  zcompile-many "${ZSH_CUSTOM_PLUGINS_DIR}/ghostty-integration"
+fi
+
 if [[ "${ZSH_CUSTOM_PLUGINS_DIR}/zoxide-integration.zsh" -nt "${ZSH_CUSTOM_PLUGINS_DIR}/zoxide-integration.zsh.zwc" ]]; then
   zcompile-many "${ZSH_CUSTOM_PLUGINS_DIR}/zoxide-integration.zsh"
 fi

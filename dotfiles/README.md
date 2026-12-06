@@ -14,7 +14,7 @@ The **top level** of this directory contains subdirectories that correspond to *
 
 - Usable:
   - [zsh](./zsh/README.md).
-  - [Kitty](./kitty/README.md).
+  - [Ghostty](./ghostty/README.md).
   - [`neovim`](./neovim/README.md).
   - [vscodium](./codium/README.md).
 - In progress:

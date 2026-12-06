@@ -1,5 +1,9 @@
 # Kitty
 
+> [!WARNING] **Deprecation notice**
+>
+> This setup has depreceted kitty in favour of ghostty as simpler alternative.
+
 Source: https://github.com/kovidgoyal/kitty.
 Docs: https://sw.kovidgoyal.net/kitty/.
 
