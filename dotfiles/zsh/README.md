@@ -496,7 +496,7 @@ After you generated the completions, ensure that the directory with the `_bun` c
 Use `opencode` to generate completions for zsh:
 
 ```bash
-env "SHELL=${SHELL##*/}" opencode completion > "${ZSH_COMPLETIONS_DIR}/_opencode"
+opencode --completions "${SHELL##*/}" > "${ZSH_COMPLETIONS_DIR}/_opencode"
 ```
 
 After you generated the completions, ensure that the directory with the `_opencode` completions file is on your zsh `fpath`.

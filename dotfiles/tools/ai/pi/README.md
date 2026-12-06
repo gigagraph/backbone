@@ -32,7 +32,7 @@ Build the project:
 env \
   RELEASE_TAG="$(git describe --exact-match --tags)" \
   \
-  ./scripts/build-binaries.sh --skip-deps --skip-install --platform "$(echo "$(uname -s)-$(uname -m | sed 's/x86_64/x64/')" | tr '[:upper:]' '[:lower:]')"
+  ./scripts/build-binaries.sh --skip-install --platform "$(echo "$(uname -s)-$(uname -m | sed 's/x86_64/x64/')" | tr '[:upper:]' '[:lower:]')"
 ```
 
 Install the build:

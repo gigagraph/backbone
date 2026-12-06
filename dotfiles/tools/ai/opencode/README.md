@@ -32,13 +32,13 @@ Build the project:
 env \
   OPENCODE_VERSION="$(git describe --exact-match --tags)" \
   \
-  ./packages/opencode/script/build.ts --single
+  ./packages/cli/script/build.ts --single
 ```
 
 Install the built binary:
 
 ```bash
-sudo install -C -D "./packages/opencode/dist/opencode-$(echo "$(uname -s)-$(uname -m | sed 's/x86_64/x64/')" | tr '[:upper:]' '[:lower:]')/bin/opencode" /usr/local/bin/opencode
+sudo install -C -D "./packages/cli/dist/cli-$(echo "$(uname -s)-$(uname -m | sed 's/x86_64/x64/')" | tr '[:upper:]' '[:lower:]')/bin/opencode" /usr/local/bin/opencode
 ```
 
 ### Integrate `opencode` with other programs
